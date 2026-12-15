@@ -1,0 +1,33 @@
+{
+ "modelo_base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "quantizacao": "4-bit NF4 + double quant (QLoRA)",
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "lora_dropout": 0.05,
+ "lora_alvos": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "epocas": 1,
+ "lr": 0.0002,
+ "lote": 4,
+ "acumulacao_gradiente": 4,
+ "max_tokens": 1024,
+ "aquecimento": 0.05,
+ "agendador": "cosine",
+ "semente": 42,
+ "max_novos_tokens": 256,
+ "lote_geracao": 8,
+ "gpu": "Tesla T4",
+ "tempo_inferencia_base_s": 203,
+ "parametros_treinaveis": 18464768,
+ "tempo_treino_s": 1575,
+ "perda_treino_final": 0.0005956995766609908,
+ "perda_validacao_final": 0.002744448371231556,
+ "tempo_inferencia_finetuned_s": 294
+}
